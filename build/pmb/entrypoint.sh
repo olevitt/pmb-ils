@@ -23,5 +23,5 @@ function initialiser_parametres {
 [ ! -f /var/www/html/pmb/includes/db_param.inc.php ] && initialiser_parametres
 
 wait_for_db
-service php7.4-fpm start
+service php8.4-fpm start
 nginx -g 'daemon off;'

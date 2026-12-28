@@ -1,12 +1,11 @@
-FROM debian:bullseye-slim
+FROM debian:trixie
 
-ARG PMB_VERSION
-ARG PMB_URL
+ENV PMB_VERSION=8.1.0.9
+ENV PMB_URL=https://forge.sigb.net/attachments/download/5357/pmb8.1.0.9.zip
 
-ENV PMB_VERSION=$PMB_VERSION
-ENV DEBIAN_FRONTEND noninteractive
+ENV DEBIAN_FRONTEND=noninteractive
 
-ARG PHP_VERSION_MOLECULE=7.4
+ARG PHP_VERSION_MOLECULE=8.4
 ARG PHP_VERSION=php${PHP_VERSION_MOLECULE}
 ARG PHP_DIR=php/${PHP_VERSION_MOLECULE}
 
@@ -44,7 +43,7 @@ RUN set -x ; \
 
 RUN set -x ; \
     wget $PMB_URL ; \
-    unzip pmb7*.zip ; rm pmb7*.zip ; chown -R www-data:www-data /var/www/html
+    unzip pmb8*.zip ; rm pmb8*.zip ; chown -R www-data:www-data /var/www/html
 
 ADD default /etc/nginx/sites-available/
 
