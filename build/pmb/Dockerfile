@@ -1,7 +1,7 @@
 FROM debian:trixie
 
-ENV PMB_VERSION=8.1.0.9
-ENV PMB_URL=https://forge.sigb.net/attachments/download/5357/pmb8.1.0.9.zip
+ENV PMB_VERSION=8.1.1.9
+ENV PMB_URL=https://forge.sigb.net/attachments/download/5643/pmb8.1.1.9.zip
 
 ENV DEBIAN_FRONTEND=noninteractive
 
